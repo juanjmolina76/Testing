@@ -1,0 +1,9 @@
+en node
+
+ir a
+
+D:
+cd 0-Estudio\0-JUAN\0-Cursos\00-Testing\0-TESTINNG_JM
+
+abrir con cmde y poner
+npx cypress open
